@@ -1,0 +1,269 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scene/Menu/Splash.unity
+    guid: 99782744064d2b54bbf4ebbb2440ad7e
+  - enabled: 1
+    path: Assets/Scene/Menu/Setting.unity
+    guid: 56a8495a3590394488b6dbaa30f11b63
+  - enabled: 1
+    path: Assets/Scene/Menu/Menu.unity
+    guid: ecdcd6c9b75590b4a848c84f74f64fbd
+  - enabled: 1
+    path: Assets/Scene/Menu/Kerajaan.unity
+    guid: 843d1e46ffe3ae44ba0cda214431c97a
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/ringkasanSP.unity
+    guid: 3b2f7f32006212d4697dd2109e13283c
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/gameplaySP.unity
+    guid: 7d5722acaf4978249b730a7d24c567ba
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/tutorTG.unity
+    guid: 7fd699ecfed62e64eaff15bd34395260
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/tg1.unity
+    guid: a323d0cc924d0e44ba528342dfd77331
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/FinishTG1.unity
+    guid: 65a3632abdfe02e4eac8d7293a71bedb
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/tutorPZ.unity
+    guid: f697e462c11d1464793aa3468b1c2d79
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/pz1.unity
+    guid: 90e3f31ec80b0c04597ffe30d2dc649d
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/FinishPZ1.unity
+    guid: 230341cbf1a363b4eb37c79fe3222682
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/tutorNK.unity
+    guid: 90ad8a891ae36b4479e4a9260bf40d64
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/nk1.unity
+    guid: 8c04d8904a730c9449b6f8ac3f52f2cb
+  - enabled: 1
+    path: Assets/Scene/1. Samudera Pasai/FinishNK1.unity
+    guid: 2e01d0e1f1e559346af9c6095e3f96c2
+  - enabled: 1
+    path: Assets/Scene/2. Aceh Darussalam/ringkasanAD.unity
+    guid: 7cba1ea89f8d1304c9d87cb4de87047d
+  - enabled: 1
+    path: Assets/Scene/2. Aceh Darussalam/gameplayAD.unity
+    guid: 6d7ee397883930941b0021a30976bac9
+  - enabled: 1
+    path: Assets/Scene/2. Aceh Darussalam/tg2.unity
+    guid: 927c2710701a22d4a9ca7782b8fa7a2d
+  - enabled: 1
+    path: Assets/Scene/2. Aceh Darussalam/FinishTG2.unity
+    guid: 9273fc73d6ac1d4408862ff320ccb2fa
+  - enabled: 1
+    path: Assets/Scene/2. Aceh Darussalam/pz2.unity
+    guid: 18af4d6a89706dc468bdd464157fba91
+  - enabled: 1
+    path: Assets/Scene/2. Aceh Darussalam/FinishPZ2.unity
+    guid: 8ea106f1d2ee20c4e9ddc6bbfacbe641
+  - enabled: 1
+    path: Assets/Scene/2. Aceh Darussalam/nk2.unity
+    guid: a54da2256024c1e4eb184d60e51dba11
+  - enabled: 1
+    path: Assets/Scene/2. Aceh Darussalam/FinishNK2.unity
+    guid: d50445aae3c8fee4aaca3575c01c7f37
+  - enabled: 1
+    path: Assets/Scene/3. Demak/ringkasanD.unity
+    guid: 348fe5737261bea49bd6b8ca423c671a
+  - enabled: 1
+    path: Assets/Scene/3. Demak/gameplayD.unity
+    guid: 59efe8deaa501b548a224e1f68e6956f
+  - enabled: 1
+    path: Assets/Scene/3. Demak/tg3.unity
+    guid: 3796c681135e0514586d507e98bc21c0
+  - enabled: 1
+    path: Assets/Scene/3. Demak/tg3(1).unity
+    guid: 7a4c08068fd990140a7b978eb734378a
+  - enabled: 1
+    path: Assets/Scene/3. Demak/FinishTG3.unity
+    guid: 3c19a6c668016494d8500960d3ff5a4e
+  - enabled: 1
+    path: Assets/Scene/3. Demak/pz3.unity
+    guid: f5364c7405ed04d4798c6f05684bf2a8
+  - enabled: 1
+    path: Assets/Scene/3. Demak/pz3(1).unity
+    guid: 5afcf1e46e793e246a25a8c5e20bbfa7
+  - enabled: 1
+    path: Assets/Scene/3. Demak/FinishPZ3.unity
+    guid: 087b9235d05f51447bf792b257cde91d
+  - enabled: 1
+    path: Assets/Scene/3. Demak/nk3.unity
+    guid: cc9d4f47a07bf3c4a8a1de6e2bac8679
+  - enabled: 1
+    path: Assets/Scene/3. Demak/nk3(1).unity
+    guid: e258cb5b94a05d647966029de0a036d9
+  - enabled: 1
+    path: Assets/Scene/3. Demak/FinishNK3.unity
+    guid: e94ff632ee0b7b545a911ba9aa9c827a
+  - enabled: 1
+    path: Assets/Scene/4. Banten/ringkasanB.unity
+    guid: 5958f3163d6b8fd47af817b0f56e353d
+  - enabled: 1
+    path: Assets/Scene/4. Banten/gameplayB.unity
+    guid: 83a95fc685e823944af26dc8988f144e
+  - enabled: 1
+    path: Assets/Scene/4. Banten/tg4.unity
+    guid: ab7268dd8db8df24bb0a1c90e27944d4
+  - enabled: 1
+    path: Assets/Scene/4. Banten/tg4(1).unity
+    guid: e146803294a6fed4f90a6871fd9681b9
+  - enabled: 1
+    path: Assets/Scene/4. Banten/FinishTG4.unity
+    guid: 12f490f435a427d4c970a60b3ad50321
+  - enabled: 1
+    path: Assets/Scene/4. Banten/pz4.unity
+    guid: 9e89d35193ce1b54797670b82b51c7d0
+  - enabled: 1
+    path: Assets/Scene/4. Banten/pz4(1).unity
+    guid: af0500d677608db4d8fee94e7606d039
+  - enabled: 1
+    path: Assets/Scene/4. Banten/FinishPZ4.unity
+    guid: 77e9a21d3c4217c44a118f15972e0b4a
+  - enabled: 1
+    path: Assets/Scene/4. Banten/nk4.unity
+    guid: 33eca842713d783458bc030e214d8583
+  - enabled: 1
+    path: Assets/Scene/4. Banten/nk4(1).unity
+    guid: 8841340eff0512e40b5eca0ff1b0ed6f
+  - enabled: 1
+    path: Assets/Scene/4. Banten/FinishNK4.unity
+    guid: d04c5e6603641e84f8d247e8757fdec5
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/ringkasanTN.unity
+    guid: d3c47710ac8193c45bda7ebb5b4422ec
+  - enabled: 0
+    path: Assets/Scene/5. Ternate/gameplayTN.unity
+    guid: 9f8bd61d1ecb83c41b6a7f98cae1e98e
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/tg5.unity
+    guid: 7511a4f36f1a0534f9001e5e6a66723b
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/tg5(1).unity
+    guid: 952ffaffb21048d4fb840843f2d5062b
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/tg5(2).unity
+    guid: 660a5a0915b27554f902f63aa9b641ba
+  - enabled: 0
+    path: Assets/Scene/5. Ternate/FinishTG5.unity
+    guid: a6d44e3776ff01248a145722c7e4e677
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/pz5.unity
+    guid: e050fdd697ce7d14fb32f5c5192ed8ba
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/pz5(1).unity
+    guid: 015249e26ad91fd4b949efbef3d47fe2
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/pz5(2).unity
+    guid: bd2b642d132f048498d949c09c421c14
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/FinishPZ5.unity
+    guid: 8672e6f6f547a624f84d64c30b0526e0
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/nk5.unity
+    guid: e4d5ffad49b163a438f3f342424d1b1a
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/nk5(1).unity
+    guid: 99cab50d94c75544687e0d940bf4deff
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/nk5(2).unity
+    guid: 35c34be16fd9d9240b2a785a72eedeed
+  - enabled: 1
+    path: Assets/Scene/5. Ternate/FinishNK5.unity
+    guid: 9417d5891e0503f47ae88d3bf395a07f
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/ringkasanTD.unity
+    guid: 90786577c8c55874093a4109a3086d20
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/gameplayTD.unity
+    guid: 8167de5eb5f02aa419f97149981c8331
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/tg6.unity
+    guid: 2cbb53b2059356d41b1d7f4654ebc6cb
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/tg6(1).unity
+    guid: 7f9ea68bf8a7f3444b7c8d9befdd5fb7
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/tg6(2).unity
+    guid: fe7891c10d96fa249a3a271c24d7a072
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/FinishTG6.unity
+    guid: b88fa00c2888f184a8dc34d2d7377a7e
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/pz6.unity
+    guid: 25008bab2651cbe4ebed659e0b7d7bd7
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/pz6(1).unity
+    guid: c10f72021b4db14498c23f24fcafb35f
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/pz6(2).unity
+    guid: 4972648c9264b5549b8a790ecf45357f
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/FinishPZ6.unity
+    guid: 0b07f370ac0264f4b9b5642474a866b5
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/nk6.unity
+    guid: a6c6d3aaa8648f74885c26ad8518170b
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/nk6(1).unity
+    guid: fb272dc1663697549a7824d997312011
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/nk6(2).unity
+    guid: 4be3ce81f54342e43ac66c0519567ed8
+  - enabled: 1
+    path: Assets/Scene/6. Tidore/FinishNK6.unity
+    guid: ff0eb296de802064f8e491c3c2309b27
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/ringkasanGT.unity
+    guid: ca7fb05315f7c4c4ea022a709100eb76
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/gameplayGT.unity
+    guid: 7b4d0f18a74e7d54ab6f36670aeba8cb
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/tg7.unity
+    guid: 58e54311cf1bc3d4cbf39bbcb1d77c11
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/tg7(1).unity
+    guid: 617eb2cccc1db0441b84598fa18f9886
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/tg7(2).unity
+    guid: 7df379955069cf34b87a98c69ef7277f
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/FinishTG7.unity
+    guid: 2e1855e418d605740982ef1d4e327925
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/pz7.unity
+    guid: dd2f488c3ce93624ba5b1e3fb2e7da5e
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/pz7(1).unity
+    guid: 359865fea92639b4ea4d98376cbbc34d
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/pz7(2).unity
+    guid: 77c04d4076a603a4f8e67fb54a53a2dc
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/FinishPZ7.unity
+    guid: 75de20ed4695b544597e365c63b9c684
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/nk7.unity
+    guid: fa97d3f8be820de428c6da3d6983f3df
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/nk7(1).unity
+    guid: c1a61fd313118404f82d9836e35f965c
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/nk7(2).unity
+    guid: aaa535c25b503c14fb9eb6e15501ac3c
+  - enabled: 1
+    path: Assets/Scene/7. Gowa Tallo/FinishNK7.unity
+    guid: 7c92f2be6bbeea4438fc37e77888ecc6
+  m_configObjects: {}
